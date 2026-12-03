@@ -1,0 +1,9 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+~$*.xlsx
+
+# old local copies
+group_proj (1).ipynb
+/Component_plot.png
