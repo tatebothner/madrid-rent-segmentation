@@ -57,6 +57,10 @@ Key effects: the size elasticity of rent is **0.66** (central) and **0.56** (out
 | ![Rent per m² by district](figures/rent_m2_by_district.png) | ![Cluster profiles](figures/cluster_profiles.png) |
 | ![Silhouettes](figures/silhouettes.png) | ![Real vs predicted](figures/real_vs_predicted.png) |
 
+## Data
+
+The dataset is a snapshot of Madrid rental listings collected from [Idealista](https://www.idealista.com/), Spain's main property portal. It was provided as course material, so the original scrape date and collection method are not documented. The listing data belongs to Idealista and is included here only for educational, non-commercial use.
+
 ## Repository contents
 
 | File | Description |
