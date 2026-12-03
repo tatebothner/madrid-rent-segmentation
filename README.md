@@ -59,16 +59,15 @@ Key effects: the size elasticity of rent is **0.66** (central) and **0.56** (out
 
 ## Data
 
-The dataset is a snapshot of Madrid rental listings collected from [Idealista](https://www.idealista.com/), Spain's main property portal. It was provided as course material, so the original scrape date and collection method are not documented. The listing data belongs to Idealista and is included here only for educational, non-commercial use.
+The dataset is a snapshot of 2,070 Madrid rental listings collected from [Idealista](https://www.idealista.com/), Spain's main property portal. It was provided as course material, so the original scrape date and collection method are not documented.
+
+**The data is not included in this repository** because the listings belong to Idealista. Every result, table and chart can still be seen in the rendered notebook. To re-run the analysis, place a file named `Houses for rent in Madrid_2026.xlsx` in the repository root with these columns: `Id, District, Address, Number, Area, Rent, Bedrooms, Sq.Mt, Floor, Outer, Elevator, Penthouse, Cottage, Duplex, Semidetached`.
 
 ## Repository contents
 
 | File | Description |
 |---|---|
-| `madrid_rent_analysis.ipynb` | Full analysis notebook, with outputs |
-| `Houses for rent in Madrid_2026.xlsx` | Raw listings data |
-| `Houses_segmented.xlsx` | Cleaned data with factor scores and segment labels (notebook output) |
-| `Regression_results.xlsx` | Effects, model comparison, held-out scores and flagged opportunities (notebook output) |
+| `madrid_rent_analysis.ipynb` | Full analysis notebook, with outputs. Also writes `Houses_segmented.xlsx` and `Regression_results.xlsx` when run |
 | `figures/` | Saved plots |
 
 ## Running it
